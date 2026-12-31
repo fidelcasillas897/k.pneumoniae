@@ -1,0 +1,51 @@
+assembly_accession,panel_role,primary_exclusion_flag,refseq_status_in_snapshot,taxonomy_check_in_snapshot,geographic_origin_reported,country_label,mlst_sequence_type,checkm_version,checkm_completeness_pct,checkm_contamination_pct,pgap_revision,gbff_sha256_analysis,replicons,ncrna_features,trna_tyr_features,rtt_copies,rtt_clusters
+GCF_000364385.3,primary_and_expanded,,current,OK,USA,USA,ST11,v1.2.3,98.93,1.35,v6.10,d300abc4710c90d903f1f12fedf00c42890adef6e856b07cde66bbc33e14d2cb,5,12,3,8,3
+GCF_000739495.1,primary_and_expanded,,current,OK,USA: HHS Region 5,USA,ST395,v1.2.5,99.24,1.24,v6.11,9d3d367ffadeb53861e8a7e5e67b031147dc707f67a335338189522b7e5512f7,3,12,3,8,3
+GCF_000764615.1,primary_and_expanded,,current,OK,Nepal,Nepal,ST15,v1.2.5,98.25,2.62,v6.11,5e1c0de456530e886b371255533eded2728d8543ce21acc8fadc39d4f9921e93,5,11,3,7,3
+GCF_000775955.1,primary_and_expanded,,current,OK,China:Hangzhou,China,ST17,v1.2.5,99.06,0.87,v6.11,26e73dd5597301ce882dec186bcae53d2953a1c2bfe6dd5d1088f31abc6f31d1,1,12,3,8,4
+GCF_000807395.2,expanded_only,contamination,suppressed,OK,USA,USA,ST258,,,,v5.0,00748ab62c17ef59144a91a3977d3a1984037fbccc73bf3633e90da998bdbae0,4,11,3,7,3
+GCF_000814305.1,primary_and_expanded,,current,OK,USA,USA,ST258,v1.2.5,99.24,0.19,v6.11,297e310e0db95d3d9a3ecddadab785a90bf78776bd8e322b3a153ff4fc58c448,5,11,3,7,3
+GCF_000968155.1,primary_and_expanded,,current,OK,,,ST66,v1.2.5,97.98,0.45,v6.11,fb910d30b603a474feb9217a2890530f2e68a19a9fc8ed3ccc9a0285c6119270,3,8,3,4,1
+GCF_001022035.1,primary_and_expanded,,current,OK,USA:Virginia,USA,ST11,v1.2.5,99.11,0.39,v6.11,b86b641bdc08ce03621457121fa9f123d18ace23c63c367d602096a591059d91,4,10,3,6,2
+GCF_001022175.1,primary_and_expanded,,current,OK,USA:Virginia,USA,ST941,v1.2.5,98.66,0.84,v6.11,fb0576bd4ae2010a14515506745e50f7b07b095a9af78d5b21307e2139ce2ef1,6,10,3,6,3
+GCF_001022235.1,primary_and_expanded,,current,OK,USA:Virginia,USA,ST258,v1.2.5,98.96,0.19,v6.11,7ac0a0abd8b67eeaab0fef496be3f44a54a34e2c6523792652ed91db808edc43,5,11,3,7,3
+GCF_001185665.2,primary_and_expanded,,current,OK,,,ST309,v1.2.3,99.27,1.86,v6.9,33378a543f5576e47d65b28dceaabc3cd8d0103e95c03fc6334be4e04fa9b164,6,11,3,7,4
+GCF_001307175.1,primary_and_expanded,,current,OK,Korea: Seoul,Korea,ST14,v1.2.3,98.6,1.29,v6.9,60920e623d7c531722540e036c608418a8055de5590496aa7a8683d48c99282d,3,12,3,8,2
+GCF_001455995.1,primary_and_expanded,,current,OK,United Arab Emirates,United Arab Emirates,ST147,v1.2.4,98.29,1.42,v6.10,459975fc2455bc563634e7c4a73a5553d5f441f6fca31da4a1e57470c5eb2eb9,7,10,3,6,4
+GCF_001456055.3,primary_and_expanded,,current,OK,Canada: Calgary,Canada,ST278,v1.2.5,98.61,0.98,v6.11,e20ff5fcf09fb4d934272cdace7b2840abc4c154251605bdc9461b43f805299a,5,10,3,6,4
+GCF_001456095.3,primary_and_expanded,,current,OK,Canada: Calgary,Canada,ST278,v1.2.5,98.61,0.68,v6.11,b0a537b6cf81e5d553ae814c06d0d8476de5c4cafb0094187c155314162c4dcb,5,10,3,6,4
+GCF_001456135.1,primary_and_expanded,,current,OK,USA:Virginia,USA,ST941,v1.2.3,98.49,0.84,v6.9,e466af5da5237f876850cd48dc96a640c741b607a367721cf152c12177a176c7,6,10,3,6,3
+GCF_001482345.1,primary_and_expanded,,current,OK,China: Harbin,China,ST111,v1.2.3,98.26,1.2,v6.9,3c41d38db327db15ddbcd489b109de46879b125404ea95c4f8a661e37250664b,3,11,3,7,4
+GCF_001548315.1,expanded_only,organism,suppressed,Failed,,,ST3851,v1.2.0,98.25,1.11,v6.3,ed7b8c1a072efeed5ee67b25a516d2b8b6848ab7b7f1c79eed35c0ea86f5f12f,1,8,3,4,1
+GCF_001644765.1,primary_and_expanded,,current,OK,United Arab Emirates,United Arab Emirates,ST147,v1.2.5,98.02,1.68,v6.11,d97a2f2e0e61a353576fc7994cb5617d175f15dcf7b600a9b1537de8fa12b485,6,10,3,6,4
+GCF_001646625.1,primary_and_expanded,,current,OK,China: Beijing,China,ST1536,v1.2.5,98.46,0.68,v6.11,d3fa63478ddd78252ebdec357f624d21d60b220a7d610c9364f19f0e23eebed3,3,11,3,7,3
+GCF_001648215.1,primary_and_expanded,,current,OK,USA,USA,ST147,v1.2.5,98.72,1.47,v6.11,1ab3efbee484311517c43120b3633a6efb3c0807b45814e4f8187f9d14b04347,4,10,3,6,4
+GCF_001663195.1,primary_and_expanded,,current,OK,China: hangzhou,China,ST15,v1.2.5,97.81,0.73,v6.11,ab8b6cc9e14508e1c54e1b305a40d5d605e036fc6a68f477e6e270695237b330,2,12,3,8,3
+GCF_001663295.1,primary_and_expanded,,current,OK,USA,USA,ST37,v1.2.5,98.98,0.98,v6.11,d7c708d953f935bb8cc959ef8390e3dbf026042263c90d7f178f6ace7c24aa4d,4,12,3,8,4
+GCF_001663435.1,primary_and_expanded,,current,OK,USA,USA,ST273,v1.2.5,98.46,0.84,v6.11,94775d72b3fa0b1efad5584251ea9a64192401725abcd9072dc88dca7ede51a8,2,11,3,7,4
+GCF_001663455.1,primary_and_expanded,,current,OK,USA,USA,ST2623,v1.2.3,98.29,0.86,v6.9,7bbbeafe5d84bc6199fa47606d2a6d59c0fd0f9d4c68d03578b864dd66de2309,4,11,3,7,3
+GCF_001675125.1,primary_and_expanded,,current,OK,USA,USA,ST258,v1.2.3,98.79,0.19,v6.9,961160204c91e9d0deb72158c7f58a48a51081d8617a73b7e2b4af15191702d7,4,11,3,7,3
+GCF_001676825.1,primary_and_expanded,,current,OK,China: Beijing,China,ST1536,v1.2.3,98.29,0.68,v6.9,8cdb66498cfb1e887cd16ab2ad721b32a7bb0eaa9e49475b129bcb0370759987,3,11,3,7,3
+GCF_001699105.2,primary_and_expanded,,current,OK,China:Hangzhou,China,ST17,v1.2.3,98.89,1.83,v6.9,8f2367e262596ef97271338ff0c6295e982d6a155fdc6e16f6259a069c5d68f5,3,14,3,10,5
+GCF_001701425.2,primary_and_expanded,,current,OK,Greece: Athens,Greece,ST147,v1.2.3,98.03,1.33,v6.10,ceadb25844c33ab0d93be475fc19d21c750a379a55dc5cf431edfe16c697e5f3,6,10,3,6,4
+GCF_001701835.2,primary_and_expanded,,current,OK,Greece: Athens,Greece,ST11,v1.2.5,99.07,0.48,v6.11,ec123c1c35ad29eb996576dca3d8e16faf414c4cc5ba75f41d221d17a0188fb3,6,11,3,7,3
+GCF_001701845.2,primary_and_expanded,,current,OK,Greece: Athens,Greece,ST258,v1.2.5,99.15,0.28,v6.11,5b052c3c8f701791465cb17510d5b2218e701e1c511110d7d4dc990d95dd8c76,5,11,3,7,3
+GCF_001702045.2,primary_and_expanded,,current,OK,Greece: Athens,Greece,ST258,v1.2.5,99.01,0.45,v6.11,ce4cc2f918e675cdfb8d820bc9e706dc6dac1ecadcef1ecb900fd06c46c11293,6,12,3,8,3
+GCF_001704235.1,primary_and_expanded,,current,OK,USA: California,USA,ST34,v1.2.3,97.3,1.43,v6.9,f23f8ee21f3aa6740436760ad8f513120a7b35a187a64220c0ae034cf9e62e1b,3,13,3,9,4
+GCF_001705385.1,primary_and_expanded,,current,OK,Switzerland: Basel,Switzerland,ST512,v1.2.3,99.07,0.31,v6.9,4f53ff940b7f0f9785e136b897b3e4e0cf8d80152ff7f22a43b61653f5e2f989,4,10,3,6,2
+GCF_001708225.1,primary_and_expanded,,current,OK,Taiwan,Taiwan,ST23,v1.2.3,98.88,0.33,v6.9,efc2a24faedcdbb18e2345e7a56b468c50e0a1c782baa6fac86db7d07d8d200a,2,10,3,6,3
+GCF_001708245.1,primary_and_expanded,,current,OK,Taiwan,Taiwan,ST23,v1.2.3,98.35,0.22,v6.9,231bad4a6fdafbc87ba82c37645c123754ea0497cd3c379479c7c85dfab3157f,1,10,3,6,3
+GCF_001709275.1,primary_and_expanded,,current,OK,USA: Pennsylvania,USA,ST14,v1.2.3,98.49,1.47,v6.9,eae08ccf2c54ffd3c720b9e2d4d669d93536741a36f0b138d47ce46ec974cc38,5,11,3,7,2
+GCF_001709295.1,primary_and_expanded,,current,OK,USA: Minnesota,USA,ST14,v1.2.5,98.84,0.75,v6.11,17c98245a316913e0880581f4e75a6f7b357355657d77bcde8426ed558467d52,4,12,3,8,3
+GCF_001718115.2,primary_and_expanded,,current,OK,Brazil,Brazil,ST340,v1.2.5,98.85,0.89,v6.11,d366ed0abeeaff8fb0baf3c1128ce60eb0b07e8223ef2cad5d33edc9b3221498,9,10,3,6,3
+GCF_001721725.1,primary_and_expanded,,current,OK,USA: California,USA,ST16,v1.2.3,98.85,0.83,v6.9,d9b5b12277429e37b4b66461f13412b50f52c02a6fcb5dda409a4ed17cf6a549,1,14,3,10,4
+GCF_001741545.1,primary_and_expanded,,current,OK,USA: California,USA,ST16,v1.2.3,98.29,1.53,v6.9,426d211ef133285b66c2dbdd6403f7c69dc479be576efbb91e710d9f48e45a24,5,14,3,10,4
+GCF_001741665.1,primary_and_expanded,,current,OK,USA: California,USA,ST16,v1.2.3,98.55,1.57,v6.9,9107889a3fc0d6c140f257df08f20dae655ce72ce820526d8ea4a26cf33d5622,7,14,3,10,4
+GCF_001750805.1,expanded_only,contamination,suppressed,OK,Taiwan: Tainan,Taiwan,ST15,,,,v4.12,17fb108e2995d70c0db97026f034267d353cfd5705ec99a8918b1c9c6c2c7d8e,4,10,3,6,2
+GCF_001855315.1,primary_and_expanded,,current,OK,Singapore,Singapore,ST147,v1.2.3,98.55,1.72,v6.9,d2609c1b1cb53c2c75512994e9330b0511ccf300478154cb373bbc6b352164b7,5,10,3,6,4
+GCF_001870165.1,primary_and_expanded,,current,OK,USA:Virginia,USA,ST45,v1.2.3,98.59,0.86,v6.9,cbd1ef7e0729039f294c5d7bf3715626d2eb7bdd35af5f01018d46254ded2030,4,9,3,5,3
+GCF_001885255.2,primary_and_expanded,,current,OK,Germany: Goettingen,Germany,ST147,v1.2.3,98.42,1.21,v6.9,093a9d286325f5233e61131b7ca33e8f6c1bca1ecc666555bb2394214f357670,7,10,3,6,4
+GCF_001887985.4,primary_and_expanded,,current,OK,"China: Chengdu, Sichuan",China,ST11,v1.2.3,98.81,0.21,v6.10,a2427896b8f8450555c2bd377f20f29e1ddb9134b1342abe5013af14f14bcb64,4,9,3,5,3
+GCF_001887995.2,primary_and_expanded,,current,OK,China: Sichuan,China,ST1,v1.2.5,98.64,1.59,v6.11,4e84a71916a931aa899c42c9cce900ade944a10a78252055824a828ed055f194,4,9,3,5,3
+GCF_001902195.1,primary_and_expanded,,current,OK,USA:Minnesota,USA,ST258,v1.2.5,97.03,0.21,v6.11,c688198b2c2180fb7a3a698ef0c078fa88261a32509be8b549497a2a2af52bdf,5,10,3,6,2
+GCF_001902215.1,primary_and_expanded,,current,OK,USA:Minnesota,USA,ST258,v1.2.3,96.85,0.21,v6.9,c4f1b7199addbc3a40d214e6753cd21c30244d32ebc87ac97e7d6bf08043bdf4,5,10,3,6,2

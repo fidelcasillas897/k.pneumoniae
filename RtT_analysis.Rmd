@@ -1,0 +1,104 @@
+---
+title: "RtT sequence variation and tRNA contexts in Klebsiella pneumoniae"
+output:
+  github_document:
+    html_preview: false
+    toc: true
+---
+
+This report checks selected results of manuscript V3.4 from the [supplementary tables](README.md). It uses archived observations and predictions. It does not reconstruct the genomic annotations, alignment, tree or RNA folds.
+
+```{r setup}
+knitr::opts_chunk$set(error = FALSE, collapse = TRUE)
+read_table <- function(name) {
+  read.csv(file.path("data", name), stringsAsFactors = FALSE,
+           check.names = FALSE, fileEncoding = "UTF-8")
+}
+copies <- read_table("S2a_copies.csv")
+clusters <- read_table("S2b_clusters.csv")
+pairs <- read_table("S4_comparisons.csv")
+grid <- read_table("S6_sensitivity.csv")
+st <- read_table("S7b_assembly.csv")
+n_distinct <- function(x) length(unique(x))
+```
+
+## Study panels
+
+The expanded panel includes all primary assemblies. Each panel uses its own variant identifiers.
+
+```{r panels}
+x <- subset(copies, primary_47 == "yes")
+y <- subset(clusters, primary_47 == "yes")
+counts <- function(d, id) {
+  c(Assemblies = n_distinct(d$assembly_accession), Copies = nrow(d),
+    Clusters = n_distinct(d$cluster_id), Variants = n_distinct(id))
+}
+panels <- rbind(Primary = counts(x, x$variant_47),
+                Expanded = counts(copies, copies$variant_50))
+stopifnot(all(panels[1, ] == c(47, 325, 152, 60)),
+          all(panels[2, ] == c(50, 342, 158, 64)),
+          setequal(x$cluster_id, y$cluster_id),
+          setequal(st$assembly_accession, x$assembly_accession),
+          n_distinct(st$mlst_sequence_type) == 23)
+knitr::kable(panels)
+```
+
+## Contexts of the primary variants
+
+The same chromosome may contribute to several rows. Each sequence variant is counted once per context.
+
+```{r contexts}
+by_context <- split(x, x$context)
+context_counts <- t(vapply(by_context, function(d) {
+  counts(d, d$variant_47)
+}, numeric(4)))
+colnames(context_counts) <- colnames(panels)
+contexts_per_variant <- tapply(x$context, x$variant_47, n_distinct)
+contexts_per_chr <- tapply(x$context, x$assembly_accession, n_distinct)
+stopifnot(all(contexts_per_variant == 1), sum(contexts_per_chr > 1) == 46)
+knitr::kable(context_counts)
+```
+
+Of the primary chromosomes, **`r sum(contexts_per_chr > 1)`** carried multiple contexts. **`r sum(contexts_per_variant > 1)`** distinct variants appeared in more than one context.
+
+## Pairwise identity and predicted folding profiles
+
+Each comparison uses two distinct variants. Pairs sharing a variant are statistically dependent. Distances measure differences in predicted pairing depth over normalized sequence length.
+
+```{r comparisons}
+key <- with(pairs, paste(pmin(variant_a, variant_b),
+                          pmax(variant_a, variant_b), sep = "/"))
+stopifnot(n_distinct(key) == choose(60, 2), !anyDuplicated(key),
+          all(pairs$variant_a != pairs$variant_b),
+          setequal(c(pairs$variant_a, pairs$variant_b), x$variant_47))
+summarize_pairs <- function(d) {
+  z <- d$pairwise_identity_pct
+  c(Pairs = nrow(d), Min_pct = min(z), Median_pct = median(z),
+    Max_pct = max(z), Median_MFE_distance = median(d$distance_MFE))
+}
+results <- rbind(Within = summarize_pairs(subset(pairs, context_comparison == "within")),
+                 Between = summarize_pairs(subset(pairs, context_comparison == "between")))
+stopifnot(sum(results[, "Pairs"]) == nrow(pairs))
+knitr::kable(results, digits = 2)
+```
+
+The minimum within-context identity exceeded the maximum between-context identity by **`r round(results[1,"Min_pct"] - results[2,"Max_pct"], 2)` percentage points**. Differences in predicted profiles alone cannot establish functional differences.
+
+## Sensitivity to distance thresholds
+
+At a fixed 2,000 bp tRNA window, changes in cluster counts can be compared with the number of copies that changed context relative to the reference setting. See [Figure S1](figures/Figure_S1.pdf).
+
+```{r sensitivity}
+stopifnot(nrow(grid) == 450, all(table(grid$panel_size) == 225),
+          !anyDuplicated(grid[c("panel_size","max_gap_bp","window_bp")]))
+w <- subset(grid, panel_size == 47 & window_bp == 2000)
+stopifnot(nrow(w) == 15, all(w$copies_changed_context == 0))
+knitr::kable(w[c("max_gap_bp", "clusters", "copies_changed_context")],
+             row.names = FALSE)
+```
+
+## Software used to render this report
+
+```{r session}
+sessionInfo()
+```
